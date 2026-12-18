@@ -13,7 +13,7 @@ This is not an argument against React. It's the opposite: once you've written yo
 
 **Edition: December 2026.** Verified against Vite 8 (Rolldown), Node 26 LTS, and the current [Baseline](https://web.dev/baseline) set of browser features. All examples run in current evergreen browsers (Chrome, Edge, Firefox, Safari).
 
-Maintained by [Denis (@drylikov)](https://github.com/drylikov).
+Maintained by [Denis Rrylikov (@drylikov)](https://github.com/drylikov).
 
 ---
 
