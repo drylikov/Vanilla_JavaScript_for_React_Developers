@@ -1,4 +1,4 @@
-# Vanilla JavaScript for React Developers
+# Vanilla JavaScript for React Developers.
 
 ![Updated](https://img.shields.io/badge/updated-December_2026-blue)
 ![Vanilla JS](https://img.shields.io/badge/JavaScript-100%25_vanilla-f7df1e?logo=javascript&logoColor=black)
