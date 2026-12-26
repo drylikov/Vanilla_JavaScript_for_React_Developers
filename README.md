@@ -1290,4 +1290,4 @@ This guide was compiled from public documentation and hands-on experiments. Prim
 
 ## License
 
-MIT — see the [LICENSE](LICENSE) file. Use it, fork it, teach from it.
+[MIT](./LICENSE) © [Denis Rylikov](https://github.com/drylikov)
