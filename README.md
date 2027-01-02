@@ -4,6 +4,7 @@
 ![Vanilla JS](https://img.shields.io/badge/JavaScript-100%25_vanilla-f7df1e?logo=javascript&logoColor=black)
 ![No build step](https://img.shields.io/badge/build_step-not_required-success)
 ![License](https://img.shields.io/badge/license-MIT-green)
+<a href="https://github.com/drylikov/NextGram/actions/workflows/ci.yml"><img src="https://github.com/drylikov/NextGram/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 
 > Re-implementing everyday React patterns with nothing but the web platform — so you understand what your framework actually does for you.
 
